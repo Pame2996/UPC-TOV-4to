@@ -14,16 +14,16 @@ Then('inicia el test de personalidad', async function (this: CustomWorld) {
     const realizarTOVPage = new RealizaTOVBigFive(pageFixture.page);
     await realizarTOVPage.iniciarTest();
     if (this.esQuinto) {
-        await realizarTOVPage.responderPersonalidad();
+        await realizarTOVPage.responderPersonalidad(this.capturarPregunta);
     }
 });
 
-Then('responde el test de Riasec', async function () {
-    await new RealizaTOVRiasec(pageFixture.page).responderIntereses();
+Then('responde el test de Riasec', async function (this: CustomWorld) {
+    await new RealizaTOVRiasec(pageFixture.page).responderIntereses(this.capturarPregunta);
 });
 
-Then('responde el test de Vocare', async function () {
-    await new RealizaTOVVocare(pageFixture.page).responderHabilidades();
+Then('responde el test de Vocare', async function (this: CustomWorld) {
+    await new RealizaTOVVocare(pageFixture.page).responderHabilidades(this.capturarPregunta);
 });
 
 Then('visualiza y valida los resultados de carreras', async function (this: CustomWorld) {

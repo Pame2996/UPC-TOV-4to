@@ -49,8 +49,18 @@ export class Registrate extends BasePage{
     async clickRegistrarme(){
         await this.waitForElementVisible(this.registrarmeButton);
         await this.registrarmeButton.scrollIntoViewIfNeeded();
-        await this.registrarmeButton.click();
-        await expect(this.schoolInput).toBeVisible({ timeout: 15000 });
+        // A veces el clic cae antes de que la página termine de cargar su JavaScript y no pasa nada
+        // (la portada queda igual). Si el formulario no aparece, se vuelve a hacer clic (hasta 3 intentos).
+        for (let intento = 1; intento <= 3; intento++) {
+            await this.registrarmeButton.click();
+            try {
+                await expect(this.schoolInput).toBeVisible({ timeout: intento < 3 ? 6000 : 15000 });
+                return;
+            } catch (error) {
+                if (intento === 3) throw error;
+                await this.page.waitForLoadState('load').catch(() => {});
+            }
+        }
     }
 
     async selectSchool(codigo: string){

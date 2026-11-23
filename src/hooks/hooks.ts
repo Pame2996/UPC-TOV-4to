@@ -1,4 +1,4 @@
-import { BeforeAll, Before, After, AfterStep, AfterAll, Status, ITestCaseHookParameter, setDefaultTimeout } from "@cucumber/cucumber";
+import { BeforeAll, Before, After, AfterAll, Status, ITestCaseHookParameter, setDefaultTimeout } from "@cucumber/cucumber";
 import { chromium, webkit , Browser, BrowserContext, Page } from "@playwright/test";
 import { pageFixture } from './pageFixture';
 import fs from "fs";
@@ -57,15 +57,8 @@ After(async function (this: CustomWorld, { result }: ITestCaseHookParameter) {
   //await page.pause();
 });
 
-// Una captura de pantalla completa por paso en evidencias/<documento>/ (también se adjunta al reporte HTML)
-AfterStep(async function (this: CustomWorld) {
-  try {
-    const image = await this.evidencias.capturar(pageFixture.page);
-    await this.attach(image, "image/png");
-  } catch (error) {
-    console.error("No se pudo capturar la evidencia del paso:", error);
-  }
-});
+// Ya no se toma una captura por cada paso: cada step captura (this.capturarPantalla) solo cuando el valor
+// ya está seleccionado o ingresado, antes de continuar. En caso de error, el hook After guarda la captura ERROR_*.
 
 AfterAll(async function () {
   //await browser.close();

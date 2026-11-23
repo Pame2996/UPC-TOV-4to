@@ -34,7 +34,7 @@ export class RealizaTOVBigFive extends BasePage{
         await this.waitForElementVisible(this.personalidadTittle);
     }
 
-    async responderPersonalidad(){
+    async responderPersonalidad(capturar?: () => Promise<unknown>){
         const filePath = path.resolve(process.cwd(), "src/tests/data", getTestDataFile());
         const filasExcel = leerPreguntasConOpcion({
             filePath,
@@ -94,6 +94,8 @@ export class RealizaTOVBigFive extends BasePage{
             // Sin try/catch: si falla una pregunta el caso debe fallar (el hook After guarda la captura)
             await expect(labelASeleccionar).toBeVisible();
             await labelASeleccionar.click();
+            // Evidencia con la respuesta ya elegida (antes de pasar a la siguiente pregunta)
+            await capturar?.();
             // Espera a que la selección se refleje antes de la siguiente vuelta
             await this.page.waitForTimeout(1000);
             if(i===25){

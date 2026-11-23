@@ -21,19 +21,23 @@ When('el usuario da clic en Registrarme', async function () {
     await registratePage.clickRegistrarme();
 });
 
-When('el usuario selecciona el colegio con código {string}', async function (codigo: string) {
+When('el usuario selecciona el colegio con código {string}', async function (this: CustomWorld, codigo: string) {
     await registratePage.selectSchool(codigo);
+    await this.capturarPantalla();
     appendTestData(`Colegio (código): ${codigo}`);
 });
 
 When('el usuario selecciona el grado {string}', async function (this: CustomWorld, grado: string) {
-    this.evidencias.fijar('grado', gradoCorto(grado));
+    this.grado = gradoCorto(grado);
+    this.evidencias.fijar('grado', this.grado);
     await registratePage.selectGrade(grado);
+    await this.capturarPantalla();
     appendTestData(`Grado: ${grado}`);
 });
 
-When('el usuario selecciona la opción {string} en la pantalla Dónde estás tú', async function (posicion: string) {
+When('el usuario selecciona la opción {string} en la pantalla Dónde estás tú', async function (this: CustomWorld, posicion: string) {
     await registratePage.selectDondeEstasTu(posicion);
+    await this.capturarPantalla();
     appendTestData(`Dónde estás tú (opción): ${posicion}`);
 });
 
@@ -41,10 +45,11 @@ When('el usuario da clic en Continuar', async function () {
     await registratePage.clickContinuar();
 });
 
-When('el usuario ingresa sus datos personales con tipo de documento {string}', async function (tipoDocumento: string) {
+When('el usuario ingresa sus datos personales con tipo de documento {string}', async function (this: CustomWorld, tipoDocumento: string) {
     // TEST_TIPO_DOC, si está definido, manda sobre el tipo del Examples
     const datos = generateUserData(tipoDocumento);
     await registratePage.enterDatosPersonales(datos);
+    await this.capturarPantalla();
 });
 
 Then('se completa el registro y avanza a la siguiente pantalla', async function () {

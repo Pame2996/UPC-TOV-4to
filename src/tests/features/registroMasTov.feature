@@ -25,6 +25,12 @@ Then inicia el test de personalidad
 And responde el test de Riasec
 And responde el test de Vocare
 And visualiza y valida los resultados de carreras
+And el usuario continúa con "Quiero saber más" de las carreras compatibles
+And el usuario responde la asesoría vocacional según su grado
+And el usuario descarga sus resultados con el celular "960758095"
+And el usuario continúa en la pantalla de éxito del autoconocimiento
+And el usuario califica la experiencia con 4 estrellas
+Then en Tu ruta la card de Conócete se muestra como Completado
 
   @4to
   Examples:

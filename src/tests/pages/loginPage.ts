@@ -73,7 +73,7 @@ export class Login extends BasePage{
         console.log("Continuar botón");
         //this.clickElement(this.continuarButton);
         await Promise.all([
-            this.page.waitForURL(/test-vocacional|dimensiones|prospecto/i, { timeout: 20000 }),
+            this.page.waitForURL(/test-vocacional|dimensiones|prospecto|tu-ruta/i, { timeout: 20000 }),
             this.continuarButton.click(),
         ]);
     }

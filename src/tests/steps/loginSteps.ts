@@ -21,15 +21,19 @@ When('ingresa el DNI {string} de la seccion {string} con tipo de documento {stri
     const tipoDocumento = getTestDocumentType(tipoExample);
     // Los steps del TOV (tovSteps) leen estos valores del World
     this.esQuinto = seccion === '5to';
+    // Los steps de cierre del TOV (asesoría, Tu ruta Completado) usan this.grado
+    this.grado = seccion;
     this.evidencias.fijar('ambiente', getEnvName(AMBIENTE_POR_DEFECTO.login));
     this.evidencias.fijar('documento', dni);
     this.evidencias.fijar('grado', seccion);
     await loginPage.seleccionarTipo(tipoDocumento);
     await loginPage.ingresarDocumento(dni);
+    await this.capturarPantalla();
 });
 
-When('ingresa el número de celular',async function(){
+When('ingresa el número de celular',async function(this: CustomWorld){
     await loginPage.ingresarCelular("900999999");
+    await this.capturarPantalla();
 });
 
 When('da clic en Continuar',async function(){

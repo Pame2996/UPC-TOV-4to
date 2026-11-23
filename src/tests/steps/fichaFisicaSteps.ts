@@ -20,19 +20,23 @@ When('el usuario completa los datos principales con colegio {string}, grado {str
     // TEST_TIPO_DOC, si está definido, manda sobre el tipo del Examples
     const datos = generateUserData(tipoDocumento);
     await fichaFisicaPage.enterDatosPrincipales(datos, colegio, grado);
+    await this.capturarPantalla();
 });
 
-When('el usuario completa los datos del apoderado', async function () {
+When('el usuario completa los datos del apoderado', async function (this: CustomWorld) {
     const apoderado = generateApoderadoData();
     await fichaFisicaPage.enterDatosApoderado(apoderado);
+    await this.capturarPantalla();
 });
 
-When('el usuario selecciona la carrera de preferencia {string}', async function (carrera: string) {
+When('el usuario selecciona la carrera de preferencia {string}', async function (this: CustomWorld, carrera: string) {
     await fichaFisicaPage.selectCareer(carrera);
+    await this.capturarPantalla();
 });
 
-When('el usuario acepta el tratamiento de datos personales', async function () {
+When('el usuario acepta el tratamiento de datos personales', async function (this: CustomWorld) {
     await fichaFisicaPage.aceptarConsentimiento();
+    await this.capturarPantalla();
 });
 
 When('el usuario da clic en Registrar y guardar', async function () {

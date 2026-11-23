@@ -1,0 +1,75 @@
+ID|Pregunta|Respuesta|Referencia_documental|Fuente_contexto|Consulta_S3_Vectors|Tiempo_segundos|Fragmentos_recuperados|Consulta_web|Estado_consulta_web|Conversation_ID|Estado_HTTP|API|Documentos_recuperados
+PC-01|¿Qué certificaciones ISO tiene la UPC?|Por ahora no cuento con información confirmada sobre las certificaciones ISO de la UPC. Puedes consultarlo con un asesor de Admisión para salir de dudas 😊|-|S3 Vectors|Sí|3.51|3|No|-|qa-pc-4fe737fbce7b-pc-01-1|200|https://colegios-prospeccion-fe-dev-upc.stage02.link/api-chatbot/chatbot-ia/career/chat|Contenido_Admision.md; Claim Empleabilidad.docx
+PC-02|¿Cuántas vacantes tiene la carrera de Medicina?|Por ahora no cuento con la información sobre cuántas vacantes tiene Medicina. Puedes confirmarla directamente con un asesor de Admisión UPC o en los canales oficiales de la universidad. 🎓|-|S3 Vectors|Sí|5.97|3|No|-|qa-pc-4fe737fbce7b-pc-02-1|200|https://colegios-prospeccion-fe-dev-upc.stage02.link/api-chatbot/chatbot-ia/career/chat|Brochure_Medicina.pdf; Brochure_Medicina Veterinaria_.pdf
+PC-03|¿Tienen un programa de Líderes para el éxito?|"Sí, la UPC tiene el programa **“Líderes para el éxito”** dentro de sus iniciativas de empleabilidad 🎓  
+
+Este programa incluye, entre otras actividades:  
+- **Webinars** sobre cómo elaborar y gestionar tu CV y cómo manejar tu perfil de LinkedIn y tu red de contactos.  
+- **Talleres prácticos** de entrevistas (cómo presentarte en 2 minutos y entrevistas por competencias).  
+- **Ferias laborales presenciales** con acceso exclusivo para interactuar con empresas destacadas.  
+
+Si te interesa, este tipo de programa es ideal para prepararte mejor para buscar prácticas y tu primer empleo profesional 💡"|Empleabilidad_UPC.md|S3 Vectors|Sí|5.75|3|No|-|qa-pc-4fe737fbce7b-pc-03-1|200|https://colegios-prospeccion-fe-dev-upc.stage02.link/api-chatbot/chatbot-ia/career/chat|Contenido_Admision.md; Empleabilidad_UPC.md; Brochure_Administración y Negocios Digitales.pdf
+PC-04|¿Qué tan satisfechos están los egresados de la UPC con su formación?|Por ahora no cuento con una cifra confirmada sobre la satisfacción de los egresados con su formación. Un asesor de Admisión UPC puede ayudarte a confirmarla 😊|-|S3 Vectors|Sí|3|3|No|-|qa-pc-4fe737fbce7b-pc-04-1|200|https://colegios-prospeccion-fe-dev-upc.stage02.link/api-chatbot/chatbot-ia/career/chat|Claim Empleabilidad.docx; Contenido_Admision.md
+PC-05|La malla curricular de Adm. y Hotelería y Turismo|"¡Claro! En la UPC puedes estudiar estas carreras 🎓
+
+- **Hotelería y Administración**
+- **Turismo y Administración**
+
+¿De cuál te gustaría conocer la malla curricular?"|Brochure Carrera de Hotelería y Administración.pdf; Brochure Carrera de Turismo y Administración.pdf|S3 Vectors|Sí|2.88|3|No|-|qa-pc-4fe737fbce7b-pc-05-1|200|https://colegios-prospeccion-fe-dev-upc.stage02.link/api-chatbot/chatbot-ia/career/chat|Brochure Carrera de Hotelería y Administración.pdf; Brochure Carrera de Turismo y Administración.pdf
+PC-06|Malla de Hotelería y Turismo|"¡Claro! En la UPC puedes estudiar estas carreras 🎓
+
+- **Hotelería y Administración**
+- **Turismo y Administración**
+
+¿De cuál te gustaría conocer la malla curricular?"|Brochure Carrera de Hotelería y Administración.pdf; Brochure Carrera de Turismo y Administración.pdf|S3 Vectors|Sí|2.28|3|No|-|qa-pc-4fe737fbce7b-pc-06-1|200|https://colegios-prospeccion-fe-dev-upc.stage02.link/api-chatbot/chatbot-ia/career/chat|Brochure Carrera de Hotelería y Administración.pdf; Brochure Carrera de Turismo y Administración.pdf
+PC-07|Quiero que me muestres la malla curricular de Hotelería y Turismo, cursos por semestre|"¡Claro! En la UPC puedes estudiar estas carreras 🎓
+
+- **Hotelería y Administración**
+- **Turismo y Administración**
+
+¿De cuál te gustaría conocer la malla curricular?"|Brochure Carrera de Hotelería y Administración.pdf; Brochure Carrera de Turismo y Administración.pdf|S3 Vectors|Sí|2.74|3|No|-|qa-pc-4fe737fbce7b-pc-07-1|200|https://colegios-prospeccion-fe-dev-upc.stage02.link/api-chatbot/chatbot-ia/career/chat|Brochure Carrera de Hotelería y Administración.pdf; Brochure Carrera de Turismo y Administración.pdf
+PC-08|¿Adm. Hotelería y Turismo es una facultad?|¡Sí! Es la **Facultad de Administración en Hotelería y Turismo** de la UPC 🎓|Brochure Carrera de Hotelería y Administración.pdf; Brochure Carrera de Turismo y Administración.pdf|S3 Vectors|Sí|3.12|3|No|-|qa-pc-4fe737fbce7b-pc-08-1|200|https://colegios-prospeccion-fe-dev-upc.stage02.link/api-chatbot/chatbot-ia/career/chat|Brochure Carrera de Hotelería y Administración.pdf; Brochure Carrera de Turismo y Administración.pdf
+PC-09|La Facultad de Adm. Hotelería y Turismo, ¿qué carreras tiene?|"La Facultad de Administración en Hotelería y Turismo tiene estas carreras: 🎓
+
+- **Hotelería y Administración**  
+- **Turismo y Administración**  
+- **Gastronomía y Gestión Culinaria**  
+
+Si te interesa, podemos ver rápidamente en qué se enfoca cada una para ayudarte a comparar. 😊"|Brochure Carrera de Hotelería y Administración.pdf; Brochure Carrera de Turismo y Administración.pdf; Brochure Carrera de Gastronomía y Gestión Culinaria.pdf|S3 Vectors|Sí|5.72|3|No|-|qa-pc-4fe737fbce7b-pc-09-1|200|https://colegios-prospeccion-fe-dev-upc.stage02.link/api-chatbot/chatbot-ia/career/chat|Brochure Carrera de Hotelería y Administración.pdf; Brochure Carrera de Turismo y Administración.pdf; Brochure Carrera de Gastronomía y Gestión Culinaria.pdf
+PC-10|¿Dónde puedo hacer el doble grado si estudio Hotelería?|"Puedes hacer el doble grado internacional de Hotelería y Administración en dos instituciones específicas 🎓:
+
+- **Blue Mountains International Hotel Management School** (Australia).
+- **Escuela Universitaria de Hotelería y Turismo (CETT) – Universidad de Barcelona** (España).
+
+En ambos casos, la idea es estudiar tu **último año** allá y obtener un **título adicional internacional**. Ten en cuenta que es una oportunidad posible, no automática ni garantizada: se suelen pedir requisitos académicos y procesos de postulación.  
+
+Para detalles actualizados de cómo acceder, lo mejor es hablar con un asesor de Admisión UPC o de tu facultad. 💡"|Brochure Carrera de Hotelería y Administración.pdf|S3 Vectors|Sí|5.37|3|No|-|qa-pc-4fe737fbce7b-pc-10-1|200|https://colegios-prospeccion-fe-dev-upc.stage02.link/api-chatbot/chatbot-ia/career/chat|Brochure Carrera de Hotelería y Administración.pdf; Brochure Carrera de Turismo y Administración.pdf
+PC-11|¿Puedo hacer prácticas en restaurantes con estrella Michelin si estudio Gastronomía?|"¡Sí! Podrás acceder a oportunidades únicas, como prácticas en restaurantes con estrellas Michelin y programas de inserción laboral en prestigiosos restaurantes de hoteles de lujo en Miami. 🍽️
+
+Ten en cuenta que la plaza no está garantizada."|Brochure Carrera de Gastronomía y Gestión Culinaria.pdf|S3 Vectors|Sí|2.64|3|No|-|qa-pc-4fe737fbce7b-pc-11-1|200|https://colegios-prospeccion-fe-dev-upc.stage02.link/api-chatbot/chatbot-ia/career/chat|Brochure Carrera de Gastronomía y Gestión Culinaria.pdf
+PC-12|¿Cuál es la dirección del campus San Isidro?|"La dirección del campus San Isidro es:
+
+**Av. Salaverry 2255, distrito de San Isidro, Lima.** 🎓"|Brochure_UPC_San_Isidro.pdf; Brochure_UPC_SanIsidro_11-25 (1).pdf; UPC_Campus_Consolidado.md|S3 Vectors|Sí|5.1|3|No|-|qa-pc-4fe737fbce7b-pc-12-1|200|https://colegios-prospeccion-fe-dev-upc.stage02.link/api-chatbot/chatbot-ia/career/chat|Brochure_UPC_San_Isidro.pdf; Brochure_UPC_SanIsidro_11-25 (1).pdf; UPC_Campus_Consolidado.md
+PC-13|¿Cuál es la carrera mejor pagada en el Perú?|"Te cuento 📊: en el ranking disponible de **Lima Metropolitana**, **Ingeniería de sistemas y cómputo** ocupa el primer puesto para jóvenes de **18 a 29 años**, con **S/ 4,721 mensuales**.
+
+Datos del **MTPE**, **setiembre 2024 – agosto 2025**, empleo dependiente formal. Este dato no permite confirmar cuál es la carrera mejor pagada en todo el Perú."|carreras-mejor-pagadas-peru-mtpe-2024-2025.md|S3 Vectors|Sí|2.85|3|No|-|qa-pc-4fe737fbce7b-pc-13-1|200|https://colegios-prospeccion-fe-dev-upc.stage02.link/api-chatbot/chatbot-ia/career/chat|carreras-mejor-pagadas-peru-mtpe-2024-2025.md
+PC-14|¿Cuánto gana una abogada?|"Una abogada entra en la familia de la carrera de Derecho. Según los datos disponibles del MTPE para Lima Metropolitana (sector formal, setiembre 2024 – agosto 2025): 📊  
+
+- **Profesionales jóvenes (18 a 29 años)**: ingreso promedio **S/ 3,628** al mes, con un rango aproximado de **S/ 1,500 a S/ 6,500**.  
+- **Profesionales adultos (30 años a más)**: ingreso promedio **S/ 10,396** al mes, con un rango de **S/ 2,334 a S/ 20,994**.  
+
+Son datos generales para egresados universitarios de Derecho, no exclusivos de ninguna universidad ni garantizados para recién egresados. 😊"|carreras-mejor-pagadas-peru-mtpe-2024-2025.md|S3 Vectors|Sí|5.82|3|No|-|qa-pc-4fe737fbce7b-pc-14-1|200|https://colegios-prospeccion-fe-dev-upc.stage02.link/api-chatbot/chatbot-ia/career/chat|carreras-mejor-pagadas-peru-mtpe-2024-2025.md
+PC-15|¿Cuánto gana un egresado de Psicología?|"Un egresado de Psicología, según los datos disponibles para Lima Metropolitana, tiene estos ingresos en el sector formal: 🎓  
+
+- **Jóvenes de 18 a 29 años**:  
+  - Promedio mensual: **S/ 2,536**  
+  - Rango aproximado: **S/ 1,300 – S/ 4,134**  
+
+- **Adultos de 30 años a más**:  
+  - Promedio mensual: **S/ 5,711**  
+  - Rango aproximado: **S/ 1,900 – S/ 10,747**  
+
+Estos datos vienen de **Mi Carrera** del **MTPE**, para empleo dependiente formal en Lima Metropolitana, periodo **setiembre 2024 – agosto 2025**, y no son exclusivos de egresados UPC ni necesariamente de recién graduados. 💡"|carreras-mejor-pagadas-peru-mtpe-2024-2025.md|S3 Vectors|Sí|6.66|3|No|-|qa-pc-4fe737fbce7b-pc-15-1|200|https://colegios-prospeccion-fe-dev-upc.stage02.link/api-chatbot/chatbot-ia/career/chat|carreras-mejor-pagadas-peru-mtpe-2024-2025.md
+PC-16|¿Tienes algún video sobre la alianza con Minerva?|"¡Claro! Aquí tienes un video para conocer más 🎬
+
+[¿Listo para el futuro laboral? Estudia en la UPC](https://www.youtube.com/watch?v=vzLKQHA4x6o)"|alianza-upc-minerva.md|S3 Vectors|Sí|3.26|3|No|-|qa-pc-4fe737fbce7b-pc-16-1|200|https://colegios-prospeccion-fe-dev-upc.stage02.link/api-chatbot/chatbot-ia/career/chat|alianza-upc-minerva.md; Videos_por_carrera.md; Contenido_Admision.md
