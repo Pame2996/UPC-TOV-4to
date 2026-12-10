@@ -1,1 +1,1 @@
-src\tests\features\registroMasTov.feature:48
+src\tests\features\exploraRegistro.feature:58

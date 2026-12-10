@@ -110,11 +110,11 @@ export class Explora extends BasePage {
         await this.ingresarButton.first().click();
         await this.verificar('inicio de Explora', [
             { nombre: 'Título "Nivel: Explora las carreras"', locator: this.page.getByText(/Nivel:\s*Explora las carreras/i) },
-            { nombre: 'Subtítulo "Conoce un vistazo de tu futuro"', locator: this.page.getByText(/Conoce un vistazo de tu futuro/i) },
-            { nombre: 'Botón "¡Vamos!"', locator: this.page.getByRole('button', { name: /^¡?Vamos!?$/ }) },
+            { nombre: 'Subtítulo "Conoce más sobre tu carrera de interés"', locator: this.page.getByText(/Conoce (más sobre tu carrera de interés|un vistazo de tu futuro)/i) },
+            { nombre: 'Botón "Aceptar y continuar"', locator: this.page.getByRole('button', { name: /^¡?(Vamos|Aceptar y continuar)!?$/i }) },
         ], [], capturar);
         await capturar?.();
-        await this.page.getByRole('button', { name: /^¡?Vamos!?$/ }).first().click();
+        await this.page.getByRole('button', { name: /^¡?(Vamos|Aceptar y continuar)!?$/i }).first().click();
     }
 
     // 3) Chatbot: se valida el título y se termina la conversación
@@ -251,6 +251,7 @@ export class Explora extends BasePage {
         ], [], capturar);
         await this.page.getByText(m.opcion).filter({ visible: true }).first().click();
         await capturar?.(); // captura con la opción ya marcada
+        await (globalThis as any).__backofficeCheckpoint?.('Medidor: pantalla de la pregunta (opción marcada)', 'MEDIDOR_*', 'IN_PROGRESS');
         await this.page.getByRole('button', { name: /^¡?Continuar!?$/ }).first().click();
         // El título se busca en el texto renderizado de la página (sin tildes ni mayúsculas ni saltos de línea),
         // porque puede venir partido en varios elementos y getByText no lo une
@@ -264,6 +265,7 @@ export class Explora extends BasePage {
             { nombre: 'Botón de cierre', locator: this.page.getByRole('button', { name: m.boton }) },
         ], [], capturar);
         await capturar?.();
+        await (globalThis as any).__backofficeCheckpoint?.(`Medidor: pantalla de cierre "${m.nombreTitulo}"`, 'MEDIDOR_*', 'IN_PROGRESS');
         await this.page.getByRole('button', { name: m.boton }).first().click();
     }
 

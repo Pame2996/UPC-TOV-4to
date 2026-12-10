@@ -12,7 +12,8 @@ let context: BrowserContext;
 let page: Page;
 
 //setDefaultTimeout(90000);
-setDefaultTimeout(180000);
+// Con el backoffice por pregunta (BACKOFFICE_AUTO=si) los pasos del test duran mucho más (cada pregunta descarga los reportes): 20 min por paso
+setDefaultTimeout((process.env.BACKOFFICE_AUTO || "").toLowerCase() === "si" && (process.env.BACKOFFICE_DETALLE || "").toLowerCase() !== "no" ? 1200000 : Number(process.env.STEP_TIMEOUT_MS || 600000));
 
 BeforeAll(async function () {
   // En CI (GitHub Actions setea CI=true automáticamente) no hay pantalla disponible,

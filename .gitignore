@@ -9,3 +9,5 @@ node_modules/
 /.playwright-mcp/
 /test-data.txt
 /evidencias/
+
+/auth/

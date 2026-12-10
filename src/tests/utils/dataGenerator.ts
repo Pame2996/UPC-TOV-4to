@@ -3,7 +3,7 @@ import path from "path";
 import { getTestDocument, getTestDocumentType } from "./config";
 
 export const FIRST_NAMES = [
-    "Pruéba"
+    "PRUÉBA DEL CARMEN"
 ];
 
 export const SURNAMES = [
